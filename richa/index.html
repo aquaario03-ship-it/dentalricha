@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Richa's Dental Studio — Designing Beautiful Smiles</title>
+<meta name="description" content="A luxury smile-design studio. Cosmetic dentistry, smile makeovers, veneers and premium dental care by Dr. Richa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Loader ===== -->
+<div class="loader" id="loader">
+  <svg class="loader__mark" viewBox="0 0 200 120" width="140">
+    <path id="loaderPath" d="M20,90 C40,20 60,20 75,60 C90,100 100,20 115,50 C130,80 145,30 180,35"
+      fill="none" stroke="#B76E79" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+  <span class="loader__label">Dr. Richa's Dental Studio</span>
+</div>
+
+<!-- ===== Cursor + Glow ===== -->
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ===== Navbar ===== -->
+<header class="nav" id="navbar">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">
+      <span class="nav__logo-mark">R</span>
+      <span class="nav__logo-text">Dr. Richa's<em>Dental Studio</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#difference">The Studio</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#gallery">Transformations</a>
+      <a href="#doctor">Dr. Richa</a>
+      <a href="#journey">Journey</a>
+      <a href="#testimonials">Stories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#book" class="btn btn--ghost nav__cta">Book Consultation</a>
+    <button class="nav__burger" id="navBurger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ===== SECTION 1 — HERO ===== -->
+  <section class="hero">
+    <div class="hero__grid">
+      <div class="hero__copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Boutique Smile Design Studio</p>
+        <h1 class="hero__headline">Your Smile Is<br><span class="italic">Your Signature</span></h1>
+        <p class="hero__sub">Premium dental care, smile transformations and cosmetic dentistry, composed around you — one considered detail at a time.</p>
+        <div class="hero__actions">
+          <a href="#book" class="btn btn--primary">Book Consultation</a>
+          <a href="#gallery" class="btn btn--text">View Smile Transformations <span class="arrow">→</span></a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-stat">
+            <span class="counter" data-count="12">0</span><span class="hero__trust-suffix">+ yrs</span>
+            <small>In Practice</small>
+          </div>
+          <div class="hero__trust-stat">
+            <span class="counter" data-count="4500">0</span><span class="hero__trust-suffix">+</span>
+            <small>Smiles Designed</small>
+          </div>
+          <div class="hero__trust-stat">
+            <span class="counter" data-count="4.9">0</span><span class="hero__trust-suffix">/5</span>
+            <small>Patient Rating</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal>
+        <div class="hero__frame">
+          <div class="hero__portrait">
+            <img class="portrait-art" src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Modern dental studio treatment chair in a warm, premium interior" loading="eager">
+          </div>
+          <div class="glass-badge glass-badge--top">
+            <div class="glass-badge__stars">★★★★★</div>
+            <p>“The most gentle, precise care I've ever received.”</p>
+            <span>— Verified Patient</span>
+          </div>
+          <div class="glass-badge glass-badge--bottom">
+            <strong>4.9 / 5</strong>
+            <p>Google Reviews · 600+</p>
+          </div>
+          <div class="hero__ring"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ===== SECTION 2 — THE RICHA DIFFERENCE ===== -->
+  <section class="section difference" id="difference">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Why Patients Choose Us</p>
+    <h2 class="section__title" data-reveal>The Richa Difference</h2>
+    <p class="section__lede" data-reveal>A studio-level standard of dentistry, where clinical precision meets an unhurried, comfort-first experience.</p>
+
+    <div class="diff-grid">
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Personalised Treatment Plans</h3>
+        <p>Every smile is mapped individually — no templated protocols, only a plan designed for your face, bite and goals.</p>
+      </article>
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Advanced Dental Technology</h3>
+        <p>Digital scanning, precision imaging and minimally invasive tools for faster, gentler, more predictable results.</p>
+      </article>
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Comfort-First Experience</h3>
+        <p>Ambient interiors, sedation options and a calm, unrushed chairside manner — designed to ease dental anxiety.</p>
+      </article>
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Modern Smile Design</h3>
+        <p>Digital smile previews let you see your transformation before treatment ever begins.</p>
+      </article>
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Transparent Consultation</h3>
+        <p>Clear timelines, honest recommendations and upfront costing — never a surprise.</p>
+      </article>
+      <article class="diff-card" data-reveal>
+        <span class="diff-card__icon">✦</span>
+        <h3>Patient-Focused Care</h3>
+        <p>Long-term relationships built on trust, follow-through and genuinely listening.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3 — SIGNATURE TREATMENTS ===== -->
+  <section class="section treatments" id="treatments">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Curated Care</p>
+    <h2 class="section__title" data-reveal>Signature Treatments</h2>
+    <p class="section__lede" data-reveal>From everyday care to complete transformations — each treatment delivered with studio-level precision.</p>
+
+    <div class="treat-grid">
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--1"></div>
+        <h3>Smile Makeovers</h3><p>Complete, bespoke transformations</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--2"></div>
+        <h3>Dental Veneers</h3><p>Porcelain artistry, natural finish</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--3"></div>
+        <h3>Teeth Whitening</h3><p>Brilliance in a single visit</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--4"></div>
+        <h3>Dental Implants</h3><p>Permanent, lifelike restoration</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--5"></div>
+        <h3>Invisible Aligners</h3><p>Discreet, precise alignment</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--6"></div>
+        <h3>Root Canal Treatment</h3><p>Painless, single-sitting care</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--7"></div>
+        <h3>Kids Dentistry</h3><p>Gentle care for little smiles</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--8"></div>
+        <h3>Cosmetic Dentistry</h3><p>Artistic, detail-led enhancement</p>
+      </a>
+      <a class="treat-card" data-reveal href="#book">
+        <div class="treat-card__art treat-card__art--9"></div>
+        <h3>Emergency Care</h3><p>Prompt relief, when it matters</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4 — SMILE TRANSFORMATION GALLERY ===== -->
+  <section class="section gallery-section" id="gallery">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>The Highlight</p>
+    <h2 class="section__title" data-reveal>Smile Transformations</h2>
+    <p class="section__lede" data-reveal>Drag the divider to reveal every transformation. Click any frame to view it fullscreen.</p>
+
+    <div class="ba-slider" data-reveal>
+      <div class="ba-slider__before">
+        <img src="https://images.unsplash.com/photo-1670250492416-570b5b7343b1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Smile before cosmetic dental treatment" loading="lazy">
+      </div>
+      <div class="ba-slider__after">
+        <img src="https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Smile after cosmetic dental treatment" loading="lazy">
+      </div>
+      <div class="ba-slider__handle" id="baHandle">
+        <span class="ba-slider__handle-btn">⟷</span>
+      </div>
+      <span class="ba-slider__tag ba-slider__tag--left">Before</span>
+      <span class="ba-slider__tag ba-slider__tag--right">After</span>
+    </div>
+
+    <div class="mini-gallery">
+      <button class="mini-gallery__item" data-reveal data-view="1"><div class="mini-gallery__art mg-1"></div><span>Veneer Makeover</span></button>
+      <button class="mini-gallery__item" data-reveal data-view="2"><div class="mini-gallery__art mg-2"></div><span>Whitening Result</span></button>
+      <button class="mini-gallery__item" data-reveal data-view="3"><div class="mini-gallery__art mg-3"></div><span>Alignment Journey</span></button>
+      <button class="mini-gallery__item" data-reveal data-view="4"><div class="mini-gallery__art mg-4"></div><span>Full Smile Design</span></button>
+    </div>
+  </section>
+
+  <!-- Fullscreen viewer -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+    <div class="lightbox__art" id="lightboxArt"></div>
+  </div>
+
+  <!-- ===== SECTION 5 — MEET DR. RICHA ===== -->
+  <section class="section doctor" id="doctor">
+    <div class="doctor__grid">
+      <div class="doctor__portrait" data-reveal>
+        <img class="doctor-art" src="https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Dr. Richa, founder and lead clinician" loading="lazy">
+        <div class="doctor__badge">
+          <strong>12+</strong><span>Years of Excellence</span>
+        </div>
+      </div>
+      <div class="doctor__copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Founder &amp; Lead Clinician</p>
+        <h2 class="section__title section__title--left">Dr. Richa</h2>
+        <p class="doctor__lead">A cosmetic and restorative dentist devoted to the craft of smile design — combining clinical rigour with an artist's eye for symmetry, proportion and natural beauty.</p>
+        <p>Dr. Richa founded her studio on a simple belief: dental care should feel as considered and comfortable as any luxury experience. Every case begins with listening, and every plan is designed with the same attention a couturier gives a bespoke gown.</p>
+        <ul class="doctor__achievements">
+          <li><span>4,500+</span>Smiles transformed</li>
+          <li><span>12+</span>Years of dedicated practice</li>
+          <li><span>600+</span>Five-star patient reviews</li>
+          <li><span>15+</span>Advanced certifications</li>
+        </ul>
+        <a href="#book" class="btn btn--primary">Meet Dr. Richa In Person</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6 — PATIENT EXPERIENCE / JOURNEY ===== -->
+  <section class="section journey" id="journey">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Your Path To A New Smile</p>
+    <h2 class="section__title" data-reveal>The Patient Experience</h2>
+    <p class="section__lede" data-reveal>A calm, guided journey — from first conversation to the smile you've always wanted.</p>
+
+    <div class="timeline">
+      <div class="timeline__line"><div class="timeline__line-fill" id="timelineFill"></div></div>
+
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">01</div>
+        <h3>Consultation</h3><p>An unhurried conversation about your goals, concerns and dental history.</p>
+      </div>
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">02</div>
+        <h3>Smile Analysis</h3><p>Digital imaging and facial mapping to understand what your smile needs.</p>
+      </div>
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">03</div>
+        <h3>Treatment Planning</h3><p>A bespoke roadmap with clear timelines, options and transparent costing.</p>
+      </div>
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">04</div>
+        <h3>Procedure</h3><p>Precise, minimally invasive treatment in a calm, comfort-focused setting.</p>
+      </div>
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">05</div>
+        <h3>Aftercare</h3><p>Attentive follow-up and guidance to protect your results long-term.</p>
+      </div>
+      <div class="timeline__step" data-reveal>
+        <div class="timeline__marker">06</div>
+        <h3>Smile Transformation</h3><p>The reveal — a smile designed to be entirely, confidently yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7 — TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Patient Stories</p>
+    <h2 class="section__title" data-reveal>Loved, Trusted, Recommended</h2>
+
+    <div class="review-track-wrap" data-reveal>
+      <div class="review-track" id="reviewTrack">
+        <article class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>“I was terrified of dental visits. The team changed that completely — the calmest, most reassuring experience I've had.”</p>
+          <div class="review-card__who"><span class="avatar">A</span><div><strong>Ananya S.</strong><small>Smile Makeover</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>“My veneers look completely natural. Friends keep asking what changed — I just say I found the right studio.”</p>
+          <div class="review-card__who"><span class="avatar">K</span><div><strong>Karan M.</strong><small>Veneers</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>“From the interiors to the aftercare calls, everything felt premium and genuinely caring. Worth every rupee.”</p>
+          <div class="review-card__who"><span class="avatar">P</span><div><strong>Priya D.</strong><small>Invisible Aligners</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>“Booked my whitening before my wedding — the results were brighter than I imagined, and totally painless.”</p>
+          <div class="review-card__who"><span class="avatar">R</span><div><strong>Rhea T.</strong><small>Teeth Whitening</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>“My kids actually look forward to their dental visits now. That alone says everything about this place.”</p>
+          <div class="review-card__who"><span class="avatar">S</span><div><strong>Sameer V.</strong><small>Kids Dentistry</small></div></div>
+        </article>
+      </div>
+    </div>
+    <div class="review-dots" id="reviewDots"></div>
+  </section>
+
+  <!-- ===== SECTION 8 — CLINIC EXPERIENCE ===== -->
+  <section class="section clinic">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Step Inside</p>
+    <h2 class="section__title" data-reveal>The Clinic Experience</h2>
+    <p class="section__lede" data-reveal>Interiors designed for calm. Technology built for precision.</p>
+
+    <div class="clinic-mosaic">
+      <div class="clinic-tile clinic-tile--1" data-reveal><span>Reception &amp; Lounge</span></div>
+      <div class="clinic-tile clinic-tile--2" data-reveal><span>Treatment Suite</span></div>
+      <div class="clinic-tile clinic-tile--3" data-reveal><span>Digital Imaging</span></div>
+      <div class="clinic-tile clinic-tile--4" data-reveal><span>Sterilisation Studio</span></div>
+      <div class="clinic-tile clinic-tile--5" data-reveal><span>Consultation Room</span></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 9 — BOOK CONSULTATION ===== -->
+  <section class="section booking" id="book">
+    <div class="booking__grid">
+      <div class="booking__intro" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Reserve Your Visit</p>
+        <h2 class="section__title section__title--left">Book Your Consultation</h2>
+        <p>Tell us a little about your smile goals — our team will confirm your appointment within one business day.</p>
+        <ul class="booking__points">
+          <li>Unhurried first consultation</li>
+          <li>Digital smile preview available</li>
+          <li>Flexible scheduling, evenings included</li>
+        </ul>
+      </div>
+
+      <form class="booking-card" id="bookingForm" data-reveal novalidate>
+        <div class="field">
+          <input type="text" id="fName" required placeholder=" ">
+          <label for="fName">Full Name</label>
+        </div>
+        <div class="field">
+          <input type="tel" id="fPhone" required placeholder=" ">
+          <label for="fPhone">Phone Number</label>
+        </div>
+        <div class="field">
+          <input type="email" id="fEmail" required placeholder=" ">
+          <label for="fEmail">Email Address</label>
+        </div>
+        <div class="field">
+          <input type="date" id="fDate" required placeholder=" ">
+          <label for="fDate" class="label-static">Preferred Date</label>
+        </div>
+        <div class="field">
+          <select id="fTreatment" required>
+            <option value="" disabled selected hidden></option>
+            <option>Smile Makeover</option>
+            <option>Dental Veneers</option>
+            <option>Teeth Whitening</option>
+            <option>Dental Implants</option>
+            <option>Invisible Aligners</option>
+            <option>Root Canal Treatment</option>
+            <option>Kids Dentistry</option>
+            <option>Cosmetic Dentistry</option>
+            <option>Emergency Care</option>
+          </select>
+          <label for="fTreatment" class="label-static">Treatment Interest</label>
+        </div>
+        <div class="field field--full">
+          <textarea id="fMessage" rows="3" placeholder=" "></textarea>
+          <label for="fMessage">Message <span class="optional">(optional)</span></label>
+        </div>
+        <button type="submit" class="btn btn--primary field--full">Request Appointment</button>
+        <p class="booking-card__success" id="bookingSuccess">Thank you — your request has been received. We'll confirm shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 10 — FAQ ===== -->
+  <section class="section faq">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Good To Know</p>
+    <h2 class="section__title" data-reveal>Frequently Asked Questions</h2>
+
+    <div class="accordion" data-reveal>
+      <div class="accordion__item">
+        <button class="accordion__q">Do you offer a digital smile preview before treatment? <span class="accordion__icon">+</span></button>
+        <div class="accordion__a"><p>Yes — for smile makeovers and veneer cases, we create a digital preview so you can see your projected results before committing to treatment.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">Is dental treatment here painful? <span class="accordion__icon">+</span></button>
+        <div class="accordion__a"><p>Comfort is central to how we work. We use modern anaesthesia techniques and a gentle chairside approach, and offer sedation options for anxious patients.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">How long does a smile makeover take? <span class="accordion__icon">+</span></button>
+        <div class="accordion__a"><p>Timelines vary by case — most makeovers are completed within two to four visits over a few weeks, depending on the treatments involved.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">Do you treat children?<span class="accordion__icon">+</span></button>
+        <div class="accordion__a"><p>Yes, our kids dentistry program is designed to make dental visits a comfortable, even enjoyable, experience from an early age.</p></div>
+      </div>
+      <div class="accordion__item">
+        <button class="accordion__q">Do you accept dental emergencies? <span class="accordion__icon">+</span></button>
+        <div class="accordion__a"><p>We reserve same-day slots for emergency care — please call or WhatsApp us directly and we'll prioritise your visit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 11 — CONTACT & LOCATION ===== -->
+  <section class="section contact" id="contact">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>Visit The Studio</p>
+    <h2 class="section__title" data-reveal>Contact &amp; Location</h2>
+
+    <div class="contact__grid">
+      <div class="contact__details" data-reveal>
+        <h3>Dr. Richa's Dental Studio</h3>
+        <ul>
+          <li><span class="contact__icon">⌂</span>2nd Floor, Prestige Arcade, C-Scheme, Jaipur, Rajasthan — 302001</li>
+          <li><span class="contact__icon">☏</span>+91 98XXX XXXXX</li>
+          <li><span class="contact__icon">✎</span>hello@drrichadental.studio</li>
+          <li><span class="contact__icon">◷</span>Mon – Sat, 10:00 AM – 8:00 PM</li>
+        </ul>
+        <div class="contact__buttons">
+          <a href="#" class="btn btn--primary">WhatsApp Us</a>
+          <a href="#" class="btn btn--ghost">Get Directions</a>
+        </div>
+      </div>
+      <div class="contact__map" data-reveal>
+        <iframe title="Clinic Location" src="https://www.google.com/maps?q=Jaipur,Rajasthan&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 12 — FINAL CTA ===== -->
+  <section class="final-cta">
+    <div class="final-cta__inner" data-reveal>
+      <p class="eyebrow eyebrow--light eyebrow--center"><span class="eyebrow__dot"></span>Your Smile Awaits</p>
+      <h2>Begin Your Smile<br><span class="italic">Transformation Today</span></h2>
+      <p>Experience dental care designed around confidence, comfort and beautiful results.</p>
+      <div class="final-cta__actions">
+        <a href="#book" class="btn btn--light">Book Appointment</a>
+        <a href="#contact" class="btn btn--outline-light">Contact Clinic</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mark">R</span>
+        <span class="nav__logo-text">Dr. Richa's<em>Dental Studio</em></span>
+      </a>
+      <p>A boutique smile-design studio crafting confident, natural smiles in Jaipur.</p>
+    </div>
+    <div class="footer__col">
+      <h4>About</h4>
+      <a href="#difference">The Richa Difference</a>
+      <a href="#doctor">Meet Dr. Richa</a>
+      <a href="#journey">Patient Journey</a>
+    </div>
+    <div class="footer__col">
+      <h4>Treatments</h4>
+      <a href="#treatments">Smile Makeovers</a>
+      <a href="#treatments">Veneers &amp; Whitening</a>
+      <a href="#treatments">Implants &amp; Aligners</a>
+    </div>
+    <div class="footer__col">
+      <h4>Gallery</h4>
+      <a href="#gallery">Transformations</a>
+      <a href="#testimonials">Patient Stories</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="#contact">Studio Location</a>
+      <a href="#book">Book Consultation</a>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Facebook">◐</a>
+        <a href="#" aria-label="WhatsApp">◒</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Dr. Richa's Dental Studio. All rights reserved.</span>
+    <span>Designing Beautiful Smiles.</span>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
